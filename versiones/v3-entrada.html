@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gonso 40 · Entrada</title>
+<meta name="claude:search" content="Invitación de cumpleaños de 40 años con forma de entrada de concierto troquelada, sobre fondo azul cobalto con confeti. Los invitados confirman asistencia, eligen disfraz de Los Simpsons o Dragon Ball como dos resguardos, e indican intolerancias. Muestra fecha, lugar, precio, menú y cuenta atrás.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cartel de concierto, gráfico y seguro, con un guiño de fiesta.
+   IDEA: la invitación es una entrada troquelada: tu confirmación es arrancar tu resguardo.
+   PICTURE: una entrada gigante "40" con perforaciones sobre azul cobalto y confeti.
+   COLOUR and TYPE: cobalto a sangre, entradas amarillas, acento rosa; Anton + Space Grotesk.
+   LAYOUT: entrada protagonista, datos como cabecera del ticket, formulario como segunda entrada. */
+:root{color-scheme:light dark;--bg:light-dark(#2340ff,#0d1a6b);--tk:light-dark(#fff3b0,#1b2147);--ink:#0d0f2b;--tkink:light-dark(#0d0f2b,#fff6cf);--mute:light-dark(#54577a,#b9bde0);--yel:#ffd90f;--org:#ff7a1a;--pink:#ff3d8b;--line:light-dark(#0d0f2b,#fff6cf)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:#fff;font:500 16.5px/1.55 "Space Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.02;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,5vw,60px) max(5vw,16px)}
+.wrap{max-width:780px;margin:0 auto}
+.tk{background:var(--tk);color:var(--tkink);border-radius:18px;position:relative;-webkit-mask:radial-gradient(circle 16px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 16px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 16px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 16px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:relative;overflow:hidden}
+.conf{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.conf rect,.conf circle{animation:fall 7s linear infinite}
+@keyframes fall{from{transform:translateY(-40px)}to{transform:translateY(40px)}}
+.hero{position:relative;display:grid;grid-template-columns:1fr auto;align-items:stretch}
+.hero .main{padding:clamp(22px,4vw,40px)}
+.hero .stub{border-left:4px dashed var(--line);padding:22px 18px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;width:130px}
+.stub .n{font-family:Anton,sans-serif;font-size:22px;writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:.06em}
+.adm{font-weight:700;font-size:14px}
+.hero h1{font-size:clamp(84px,22vw,190px);line-height:.86;color:var(--pink);-webkit-text-stroke:3px var(--tkink)}
+.hero h1 small{display:block;font-size:clamp(34px,7vw,58px);color:var(--tkink);-webkit-text-stroke:0;line-height:1.05;margin-top:8px}
+.hero .tag{display:inline-block;background:var(--tkink);color:var(--tk);font-weight:700;padding:5px 14px;border-radius:999px;margin-bottom:14px}
+.cd{display:flex;gap:18px;margin-top:22px;flex-wrap:wrap}
+.cd b{font-family:Anton,sans-serif;font-weight:400;font-size:38px;line-height:1;display:block}
+.cd span{font-size:13px;font-weight:700;color:var(--mute)}
+@media(max-width:560px){.hero{grid-template-columns:1fr}.hero .stub{border-left:0;border-top:4px dashed var(--line);width:auto;flex-direction:row;gap:14px}.stub .n{writing-mode:initial;transform:none}}
+</style>
+<header class="top band">
+  <svg class="conf" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g opacity=".95">
+      <rect x="60" y="60" width="16" height="34" rx="3" fill="#ffd90f" transform="rotate(20 68 77)"/><rect x="900" y="90" width="16" height="34" rx="3" fill="#ff3d8b" transform="rotate(-30 908 107)"/><circle cx="820" cy="520" r="10" fill="#ffd90f"/><circle cx="140" cy="480" r="9" fill="#ff7a1a"/><rect x="480" y="20" width="14" height="30" rx="3" fill="#7dfcff" transform="rotate(50 487 35)"/><rect x="960" y="380" width="14" height="30" rx="3" fill="#ffd90f" transform="rotate(10 967 395)"/><circle cx="30" cy="300" r="8" fill="#ff3d8b"/><rect x="620" y="560" width="16" height="34" rx="3" fill="#ff7a1a" transform="rotate(-20 628 577)"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div class="tk hero">
+      <div class="main">
+        <span class="tag">Disfraz obligatorio</span>
+        <h1>40<small>¡Gonso cumple 40!</small></h1>
+        <div class="cd" aria-label="Cuenta atrás">
+          <div><b id="cdD">–</b><span>días</span></div><div><b id="cdH">–</b><span>horas</span></div><div><b id="cdM">–</b><span>min</span></div><div><b id="cdS">–</b><span>seg</span></div>
+        </div>
+      </div>
+      <div class="stub"><span class="adm">Admite 1</span><span class="n">06·02·2027</span><span class="adm">50 €</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:2px;background:rgba(255,255,255,.35);border-radius:16px;overflow:hidden;border:2px solid rgba(255,255,255,.35)}
+.row>div{background:var(--bg);padding:18px}
+.row .k{font-size:14px;font-weight:700;opacity:.8}
+.row .v{font-family:Anton,sans-serif;font-size:30px;line-height:1.1;white-space:nowrap}
+.row p{margin:4px 0 0;font-size:15px;opacity:.9}
+.cal{display:inline-block;margin-top:14px;color:var(--yel);font-weight:700}
+.menu{margin-top:28px}
+.menu h2{font-size:clamp(34px,6vw,48px);color:var(--yel)}
+.menu ol{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}
+.menu li{display:grid;grid-template-columns:7.5em 1fr;gap:16px;border-top:2px solid rgba(255,255,255,.3);padding-top:12px}
+.menu li b{font-family:Anton,sans-serif;font-weight:400;font-size:20px;color:var(--yel)}
+@media(max-width:520px){.menu li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="row">
+      <div><div class="k">Fecha</div><div class="v">Sáb 6 feb</div><a class="cal" id="cal" href="#">+ Google Calendar</a></div>
+      <div><div class="k">Lugar</div><div class="v">La Hidro 1910</div><p>Comida a las 14:00 h</p></div>
+      <div><div class="k">Después</div><div class="v">DJ y fiesta</div><p>Hasta las 22:00 h aprox.</p></div>
+      <div><div class="k">Precio</div><div class="v">50 €</div><p>Menú 45 € + DJ 5 €</p></div>
+    </div>
+    <div class="menu">
+      <h2>El menú</h2>
+      <ol>
+        <li><b>Entrantes</b><span>Ensaladilla de pollo ahumado, aguacate y ajo confitado · Croquetas de bacalao y de chuleta de vaca · Trinxat de patata con pulpo, huevo a baja temperatura y pimentón de la Vera · Raviolis de calabacín, bacalao y bechamel de pericana</span></li>
+        <li><b>Principal</b><span>Carrillada de ternera sobre parmentier de patata y su demiglace</span></li>
+        <li><b>Postre</b><span>Torrija de brioche con sopa de crema inglesa, tartar de fresas y helado de chocolate</span></li>
+        <li><b>Bodega</b><span>Agua, refrescos, cerveza, vino tinto, blanco y rosado, café, infusiones y café licor</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.form h2{font-size:clamp(34px,6vw,48px)}
+.form .lead{margin:6px 0 18px;font-weight:700}
+#f,.done{padding:clamp(22px,4vw,36px) clamp(22px,5vw,44px)}
+.q{margin:0 0 26px;border:0;padding:0}
+.q legend,.q label.l{font-family:Anton,sans-serif;font-size:24px;margin-bottom:10px;display:block;padding:0}
+.q small{display:block;color:var(--mute);font-weight:700;margin:-6px 0 10px}
+input[type=text],textarea{width:100%;font:inherit;font-size:16px;color:var(--tkink);background:transparent;border:0;border-bottom:3px solid var(--line);padding:10px 2px;min-height:48px;border-radius:0}
+textarea{min-height:80px;resize:vertical;border:3px solid var(--line);border-radius:10px;padding:10px 12px}
+input[type=text]:focus,textarea:focus{outline:none;border-color:var(--pink)}
+input::placeholder,textarea::placeholder{color:var(--mute)}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer;z-index:2}
+.opt span{display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;border:3px solid var(--line);border-radius:12px;font-weight:700;padding:10px;text-align:center;transition:transform .15s,background .15s}
+.opt input:checked+span{background:var(--tkink);color:var(--tk)}
+.opt input:focus-visible+span{outline:3px solid var(--pink);outline-offset:3px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips .opt span{min-height:44px;padding:6px 14px;border-radius:999px}
+.chips .opt input:checked+span{background:var(--pink);color:#fff;border-color:var(--pink)}
+.stubs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stubs .opt span{flex-direction:column;min-height:200px;border-style:dashed;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(24px,4.5vw,30px);line-height:1.05;gap:10px;padding:16px 10px}
+.stubs .opt span svg{width:70px;height:70px}
+.stubs .opt span em{font:700 13px "Space Grotesk",sans-serif}
+.stubs .s input:checked+span{background:var(--yel);color:#0d0f2b;border:3px solid #0d0f2b;transform:rotate(-2deg) translateY(-4px)}
+.stubs .d input:checked+span{background:var(--org);color:#0d0f2b;border:3px solid #0d0f2b;transform:rotate(2deg) translateY(-4px)}
+#siBlock{transition:opacity .2s}#siBlock.off{opacity:.3;pointer-events:none;filter:grayscale(1)}
+#otraWrap{margin-top:12px}
+.hide{display:none!important}
+.err{color:#e0004d;font-weight:700;margin:0 0 14px}
+.send{width:100%;border:0;cursor:pointer;font:400 26px Anton,sans-serif;letter-spacing:.02em;background:var(--pink);color:#fff;border-radius:999px;min-height:62px}
+.send:hover{filter:brightness(1.08)}
+.done{text-align:center}
+.done h3{font-size:clamp(32px,6vw,44px);margin-bottom:6px}
+.sum{text-align:left;border-top:3px dashed var(--line);border-bottom:3px dashed var(--line);padding:12px 0;margin:18px 0;font-weight:700}
+.sum div{padding:3px 0}
+.wa{display:flex;align-items:center;justify-content:center;background:#25d366;color:#0b3d1f;text-decoration:none;font-weight:700;font-size:19px;border-radius:999px;min-height:58px}
+.again{background:none;border:0;color:var(--mute);font:700 15px "Space Grotesk",sans-serif;text-decoration:underline;cursor:pointer;margin-top:16px;min-height:44px}
+footer{text-align:center;padding:10px 16px 48px;font-family:Anton,sans-serif;font-size:26px;color:var(--yel)}
+</style>
+<section class="form band" id="rsvp" style="padding-top:0">
+  <div class="wrap">
+    <h2>Confirma tu entrada</h2>
+    <p class="lead">Rellena una por persona.</p>
+    <form class="tk" id="f" novalidate>
+      <div class="q">
+        <label class="l" for="nombre">Tu nombre y apellido</label>
+        <input type="text" id="nombre" autocomplete="name" placeholder="Ej.: Marta López" maxlength="80">
+      </div>
+      <fieldset class="q">
+        <legend>¿Vienes?</legend>
+        <div class="seg">
+          <label class="opt"><input type="radio" name="asiste" value="Sí"><span>¡Sí, allí estaré!</span></label>
+          <label class="opt"><input type="radio" name="asiste" value="No"><span>No puedo ir</span></label>
+        </div>
+      </fieldset>
+      <div id="siBlock">
+        <fieldset class="q">
+          <legend>Elige tu disfraz</legend>
+          <div class="stubs">
+            <label class="opt s"><input type="radio" name="disfraz" value="Los Simpsons"><span>
+              <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="30" fill="#ffc94d" stroke="#0d0f2b" stroke-width="4"/><path d="M8 32q6-24 28-24t28 24q-6 6-12 1-6 7-12 1-6 7-12 0-6 7-12 0-6 5-10-2z" fill="#ff3d8b" stroke="#0d0f2b" stroke-width="3.5" stroke-linejoin="round"/><circle cx="36" cy="36" r="11" fill="#fff" stroke="#0d0f2b" stroke-width="4"/><g stroke-width="3.5" stroke-linecap="round"><path d="M20 20l5 3" stroke="#fff"/><path d="M36 14v5" stroke="#7dfcff"/><path d="M50 19l-4 4" stroke="#fff"/><path d="M17 31l5-2" stroke="#7dff8a"/></g></svg>
+              Los Simpsons<em>Cualquier personaje o elemento de Springfield</em></span></label>
+            <label class="opt d"><input type="radio" name="disfraz" value="Dragon Ball"><span>
+              <svg viewBox="0 0 72 72" aria-hidden="true"><path d="M36 4c4 10 14 12 14 26 6-4 6-10 6-14 8 10 10 20 8 30-3 14-15 22-28 22S11 60 8 46C6 36 8 26 16 16c0 4 0 10 6 14 0-14 10-16 14-26z" fill="#ffd90f" stroke="#0d0f2b" stroke-width="4" stroke-linejoin="round"/><path d="M36 26c3 8 10 10 10 20a10 10 0 0 1-20 0c0-10 7-12 10-20z" fill="#ff3d8b" stroke="#0d0f2b" stroke-width="3.5" stroke-linejoin="round"/></svg>
+              Dragon Ball<em>Cualquier personaje o elemento de la serie</em></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="q">
+          <legend>Intolerancias o alergias</legend>
+          <small>El menú lleva pescado, pulpo, huevo, lácteos y gluten.</small>
+          <div class="chips" id="intol">
+            <label class="opt"><input type="checkbox" value="Ninguna" id="ninguna"><span>Ninguna</span></label>
+            <label class="opt"><input type="checkbox" value="Gluten"><span>Gluten</span></label>
+            <label class="opt"><input type="checkbox" value="Lactosa"><span>Lactosa</span></label>
+            <label class="opt"><input type="checkbox" value="Huevo"><span>Huevo</span></label>
+            <label class="opt"><input type="checkbox" value="Pescado"><span>Pescado</span></label>
+            <label class="opt"><input type="checkbox" value="Marisco"><span>Marisco / pulpo</span></label>
+            <label class="opt"><input type="checkbox" value="Frutos secos"><span>Frutos secos</span></label>
+            <label class="opt"><input type="checkbox" value="Vegetariano"><span>Vegetariano</span></label>
+            <label class="opt"><input type="checkbox" value="Otra" id="otra"><span>Otra</span></label>
+          </div>
+          <div id="otraWrap" class="hide"><input type="text" id="otraTxt" placeholder="¿Cuál?" maxlength="120" aria-label="Otra intolerancia"></div>
+        </fieldset>
+      </div>
+      <div class="q">
+        <label class="l" for="msg">Un mensaje para Gonso <span style="font:700 15px 'Space Grotesk';color:var(--mute)">(opcional)</span></label>
+        <textarea id="msg" maxlength="400" placeholder="Felicítale, pica un poco, lo que quieras…"></textarea>
+      </div>
+      <p class="err" id="err" role="alert"></p>
+      <button class="send" type="submit" id="sendBtn">Enviar confirmación</button>
+    </form>
+    <div class="tk done hide" id="done" aria-live="polite">
+      <h3 id="doneT">¡Casi está!</h3>
+      <p id="doneP" style="margin:0;font-weight:700"></p>
+      <div class="sum" id="sum"></div>
+      <a class="wa" id="wa" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+      <p id="waNote" style="margin:12px 0 0;font-size:14px;color:var(--mute);font-weight:700"></p>
+      <button class="again" type="button" id="again">Cambiar mi respuesta</button>
+    </div>
+  </div>
+</section>
+
+<footer>¡Los 40 de Gonso se celebran como toca!</footer>
+<script>
+{
+/* ====== CONFIGURACIÓN ======
+   SHEET_URL: URL de la Web App de Google Apps Script (ver apps-script.gs). Si está vacía, no se guarda en hoja.
+   WHATSAPP: número del organizador con prefijo y sin "+" ni espacios, p. ej. "34600111222".
+             Si está vacío, WhatsApp deja que el invitado elija a quién mandarlo. */
+const SHEET_URL = "";
+const WHATSAPP  = "";
+
+const EVENT = new Date("2027-02-06T14:00:00+01:00");
+const $ = id => document.getElementById(id);
+
+/* Cuenta atrás */
+const pad = n => String(n).padStart(2,"0");
+const tick = () => {
+  let s = Math.max(0, Math.floor((EVENT - Date.now())/1000));
+  $("cdD").textContent = Math.floor(s/86400); s %= 86400;
+  $("cdH").textContent = pad(Math.floor(s/3600)); s %= 3600;
+  $("cdM").textContent = pad(Math.floor(s/60));
+  $("cdS").textContent = pad(s%60);
+};
+tick(); setInterval(tick, 1000);
+
+/* Google Calendar */
+$("cal").href = "https://calendar.google.com/calendar/render?action=TEMPLATE"
+  + "&text=" + encodeURIComponent("Cumple 40 de Gonso (disfraz obligatorio)")
+  + "&dates=20270206T130000Z/20270206T210000Z"
+  + "&location=" + encodeURIComponent("Restaurante La Hidro 1910")
+  + "&details=" + encodeURIComponent("Comida a las 14:00 y después DJ y fiesta hasta las 22:00. 50 € por persona. Disfraz: Los Simpsons o Dragon Ball.");
+$("cal").target = "_blank"; $("cal").rel = "noopener";
+
+/* Formulario */
+const f = $("f"), siBlock = $("siBlock");
+const val = name => (f.querySelector(`input[name="${name}"]:checked`)||{}).value || "";
+f.addEventListener("change", e => {
+  const t = e.target;
+  if (t.name === "asiste") siBlock.classList.toggle("off", t.value === "No");
+  if (t.closest("#intol")) {
+    const boxes = [...document.querySelectorAll("#intol input")];
+    if (t.id === "ninguna" && t.checked) boxes.forEach(b => { if (b !== t) b.checked = false; });
+    if (t.id !== "ninguna" && t.checked) $("ninguna").checked = false;
+    $("otraWrap").classList.toggle("hide", !$("otra").checked);
+  }
+  $("err").textContent = "";
+});
+
+const collect = () => {
+  const asiste = val("asiste");
+  let intol = [...document.querySelectorAll("#intol input:checked")].map(b => b.value);
+  if (intol.includes("Otra")) {
+    const o = $("otraTxt").value.trim();
+    intol = intol.filter(x => x !== "Otra"); intol.push(o ? "Otra: " + o : "Otra");
+  }
+  return {
+    nombre: $("nombre").value.trim(),
+    asiste,
+    intolerancias: asiste === "Sí" ? intol.join(", ") : "",
+    disfraz: asiste === "Sí" ? val("disfraz") : "",
+    mensaje: $("msg").value.trim(),
+    fecha: new Date().toLocaleString("es-ES")
+  };
+};
+
+const validate = d => {
+  if (!d.nombre) return ["Pon tu nombre para saber quién eres.", "nombre"];
+  if (!d.asiste) return ["Dinos si vienes o no.", null];
+  if (d.asiste === "Sí" && !d.intolerancias) return ["Marca tus intolerancias (o «Ninguna»).", null];
+  if (d.asiste === "Sí" && !d.disfraz) return ["Elige tu disfraz: Simpsons o Dragon Ball.", null];
+  return null;
+};
+
+const waText = d => {
+  let t = `¡Hola! Confirmo para el cumple 40 de Gonso 🎉\n\nNombre: ${d.nombre}\nAsistencia: ${d.asiste === "Sí" ? "Sí voy" : "No puedo ir"}`;
+  if (d.asiste === "Sí") t += `\nIntolerancias: ${d.intolerancias}\nDisfraz: ${d.disfraz}`;
+  if (d.mensaje) t += `\nMensaje para Gonso: ${d.mensaje}`;
+  return t;
+};
+
+const row = (k, v) => { const el = document.createElement("div"); const b = document.createElement("b"); b.textContent = k + ": "; el.append(b, document.createTextNode(v)); return el; };
+
+const showDone = (d, savedToSheet) => {
+  const sum = $("sum"); sum.replaceChildren(row("Nombre", d.nombre), row("Asistencia", d.asiste === "Sí" ? "Sí voy" : "No puedo ir"));
+  if (d.asiste === "Sí") sum.append(row("Intolerancias", d.intolerancias), row("Disfraz", d.disfraz));
+  if (d.mensaje) sum.append(row("Mensaje", d.mensaje));
+  $("wa").href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(waText(d));
+  if (savedToSheet) {
+    $("doneT").textContent = d.asiste === "Sí" ? "¡Apuntado! Nos vemos el 6" : "¡Recibido! Te echaremos de menos";
+    $("doneP").textContent = "Tu respuesta ya está guardada. Si quieres, avisa también por WhatsApp.";
+    $("waNote").textContent = "";
+  } else {
+    $("doneT").textContent = "¡Último paso!";
+    $("doneP").textContent = "Pulsa el botón verde y envía el mensaje que se abre en WhatsApp para que te contemos.";
+    $("waNote").textContent = WHATSAPP ? "" : "Mándaselo a quien organiza el cumple.";
+  }
+  f.classList.add("hide"); $("done").classList.remove("hide");
+  $("rsvp").scrollIntoView({behavior:"smooth"});
+  try { localStorage.setItem("gonso40", JSON.stringify(d)); } catch(e) {}
+};
+
+f.addEventListener("submit", async e => {
+  e.preventDefault();
+  const d = collect(), bad = validate(d);
+  if (bad) { $("err").textContent = bad[0]; if (bad[1]) $(bad[1]).focus(); return; }
+  let saved = false;
+  if (SHEET_URL) {
+    const btn = $("sendBtn"); btn.disabled = true; btn.textContent = "Enviando…";
+    try {
+      await fetch(SHEET_URL, { method: "POST", mode: "no-cors", headers: {"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(d) });
+      saved = true;
+    } catch(err) { saved = false; }
+    btn.disabled = false; btn.textContent = "Enviar confirmación";
+  }
+  showDone(d, saved);
+});
+
+$("again").addEventListener("click", () => {
+  $("done").classList.add("hide"); f.classList.remove("hide");
+  $("rsvp").scrollIntoView({behavior:"smooth"});
+});
+
+/* Recuperar respuesta previa en este móvil */
+try {
+  const prev = JSON.parse(localStorage.getItem("gonso40") || "null");
+  if (prev && prev.nombre) {
+    $("nombre").value = prev.nombre; $("msg").value = prev.mensaje || "";
+    const a = f.querySelector(`input[name="asiste"][value="${prev.asiste}"]`); if (a) { a.checked = true; siBlock.classList.toggle("off", prev.asiste === "No"); }
+    const dz = f.querySelector(`input[name="disfraz"][value="${prev.disfraz}"]`); if (dz) dz.checked = true;
+    (prev.intolerancias || "").split(", ").forEach(v => {
+      const k = v.startsWith("Otra") ? "Otra" : v;
+      const b = [...document.querySelectorAll("#intol input")].find(x => x.value === k);
+      if (b) b.checked = true;
+      if (k === "Otra") { $("otraWrap").classList.remove("hide"); $("otraTxt").value = v.replace(/^Otra:?\s*/, ""); }
+    });
+  }
+} catch(e) {}
+}
+</script>
+</body>
+</html>
