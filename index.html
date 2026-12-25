@@ -401,7 +401,7 @@ f.addEventListener("submit", async e => {
   e.preventDefault();
   const d = collect(), bad = validate(d);
   if (bad) { $("err").textContent = bad[0]; if (bad[1]) $(bad[1]).focus(); return; }
-  let saved = false;
+  let saved = false, failMsg = "";
   const btn = $("sendBtn"); btn.disabled = true; btn.textContent = "Enviando…";
   if (EMAIL_TO) {
     try {
@@ -417,7 +417,10 @@ f.addEventListener("submit", async e => {
       });
       const j = await r.json().catch(() => ({}));
       saved = r.ok && String(j.success) === "true";
-    } catch(err) { saved = false; }
+      if (!saved) failMsg = /activat/i.test(j.message || "")
+        ? "El formulario está pendiente de activación. Revisa el correo " + EMAIL_TO + " (también en spam) y pulsa «Activate Form». Después vuelve a enviarlo."
+        : "No se ha podido enviar tu respuesta. Revisa tu conexión y pulsa «Enviar» de nuevo.";
+    } catch(err) { saved = false; failMsg = "No se ha podido enviar tu respuesta. Revisa tu conexión y pulsa «Enviar» de nuevo."; }
   }
   if (SHEET_URL) {
     try {
@@ -426,6 +429,7 @@ f.addEventListener("submit", async e => {
     } catch(err) {}
   }
   btn.disabled = false; btn.textContent = "Enviar confirmación";
+  if (!saved && !WHATSAPP) { $("err").textContent = failMsg || "No se ha podido enviar tu respuesta. Inténtalo de nuevo."; $("err").scrollIntoView({block:"center", behavior:"smooth"}); return; }
   showDone(d, saved);
 });
 
