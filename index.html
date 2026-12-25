@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gonso cumple 40</title>
-<meta name="claude:search" content="Invitación minimalista y tierna para un cumpleaños de 40 años sobre fondo chocolate, con una tarjeta de menú en forma de arco y una tarjeta de confirmación. Los invitados indican si van, eligen disfraz de Los Simpsons o Dragon Ball e indican intolerancias. Incluye fecha, lugar, precio y cuenta atrás.">
+<meta name="claude:search" content="Invitación minimalista para un cumpleaños de 40 años sobre fondo naranja, con una tarjeta de menú en forma de arco y una tarjeta de confirmación. Los invitados indican si van, eligen disfraz de Los Simpsons o Dragon Ball e indican intolerancias. Incluye fecha, lugar, precio y cuenta atrás.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Sarabun:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
@@ -14,8 +14,8 @@
    PICTURE: dibujitos de línea con carita (donut, globos 4 y 0, tarta, llamita) en crema y rosa.
    COLOUR and TYPE: chocolate, blanco roto, tinta marrón, rosa como único acento; Italiana + Sarabun.
    LAYOUT: una columna de 560px: portada sobre chocolate, tarjeta menú, tarjeta formulario. */
-:root{color-scheme:light dark;--accent:#c29a72;--bg:light-dark(#5c4a42,#2a211d);--onbg:#f6eee9;--onbgSoft:#d9c8bf;--card:light-dark(#fffdfb,#372c27);--ink:light-dark(#4e3d36,#f3e9e3);--soft:light-dark(#7a6860,#c4b3a9);--line:light-dark(#e6dcd6,#55463f);--line2:light-dark(#cdbfb7,#6d5c54);--tint:light-dark(#f8f2ee,#40332d);--pink:#d8b48f;--pinkD:#b8906a;--ease:cubic-bezier(.23,1,.32,1)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--accent:#e0733a;--bg:#b84a17;--onbg:#fff4ea;--onbgSoft:#ffdcc2;--card:#fff8f2;--ink:#4a2818;--soft:#8a5a41;--line:#f2dfd0;--line2:#e4c4ad;--tint:#fdeee2;--pink:#ffc9a3;--pinkD:#d9662c;--sel:#c4561f;--selD:#9e4317;--ease:cubic-bezier(.23,1,.32,1)}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Sarabun,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Italiana,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
@@ -65,7 +65,7 @@ h1,h2,h3{font-family:Italiana,Georgia,serif;font-weight:400;line-height:1.08;mar
 .age span{font-family:Italiana,serif;font-size:clamp(24px,6.4vw,32px)}
 .age b{font-family:Italiana,serif;font-weight:400;font-size:clamp(40px,10vw,54px);line-height:1;color:var(--onbg)}
 .intro{margin:10px auto 0;font-size:16px;color:var(--onbgSoft);max-width:24ch;text-wrap:balance}
-.doodles{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,4vw,22px);margin:20px auto 0;color:var(--onbg);--accent:#d8b48f}
+.doodles{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,4vw,22px);margin:20px auto 0;color:var(--onbg);--accent:#ffd2ad}
 .dd{width:clamp(46px,13vw,58px);height:clamp(46px,13vw,58px);overflow:visible}.dd.w{width:clamp(56px,16vw,72px);height:clamp(60px,17vw,77px)}
 .dd{transform-origin:50% 100%}
 @media (hover:hover){.dd:hover{animation:wob 600ms var(--ease)}}
@@ -82,7 +82,7 @@ h1,h2,h3{font-family:Italiana,Georgia,serif;font-weight:400;line-height:1.08;mar
 .facts p{margin:4px 0 0;font-size:13px;color:var(--onbgSoft);line-height:1.35}
 .nw{white-space:nowrap}
 @media(max-width:480px){.arch{margin:0 6px}}
-.cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--onbg);color:#4e3d36;text-decoration:none;font-weight:600;font-size:16px;padding:14px 28px;border-radius:999px;transition:transform 160ms var(--ease)}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--onbg);color:#9e4317;text-decoration:none;font-weight:600;font-size:16px;padding:14px 28px;border-radius:999px;transition:transform 160ms var(--ease)}
 .cta:active{transform:scale(.97)}
 .cta svg{transition:transform 200ms var(--ease)}
 @media (hover:hover){.cta:hover svg{transform:translateY(2px)}}
@@ -102,8 +102,8 @@ h1,h2,h3{font-family:Italiana,Georgia,serif;font-weight:400;line-height:1.08;mar
     </div>
     <div class="facts">
       <div><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="20" height="18" rx="4"/><path d="M3 10h20M8 3v4M18 3v4"/><path d="M8 14.5h2M12 14.5h2M16 14.5h2M8 18.5h2M12 18.5h2"/></svg><small>Cuándo</small><b>Sáb 6 feb</b><p>Comida <span class="nw">14:00 h</span></p></div>
-      <div><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 24s-8-7.2-8-13a8 8 0 0 1 16 0c0 5.8-8 13-8 13z"/><circle cx="13" cy="11" r="3" stroke="#d8b48f"/></svg><small>Dónde</small><b>La Hidro 1910</b><p>DJ hasta las <span class="nw">22:00 h</span></p></div>
-      <div><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 22V12h16v10z"/><path d="M5 15.5q2 2 4 0t4 0 4 0 4 0" stroke="#d8b48f"/><path d="M13 12V7"/><path d="M13 2.5q2.5 2 0 4q-2.5-2 0-4z" stroke="#d8b48f"/><path d="M3 22h20"/></svg><small>Precio</small><b>50 €</b><p><span class="nw">Menú 45 €</span> <span class="nw">+ DJ 5 €</span></p></div>
+      <div><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 24s-8-7.2-8-13a8 8 0 0 1 16 0c0 5.8-8 13-8 13z"/><circle cx="13" cy="11" r="3" stroke="#ffd2ad"/></svg><small>Dónde</small><b>La Hidro 1910</b><p>DJ hasta las <span class="nw">22:00 h</span></p></div>
+      <div><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 22V12h16v10z"/><path d="M5 15.5q2 2 4 0t4 0 4 0 4 0" stroke="#ffd2ad"/><path d="M13 12V7"/><path d="M13 2.5q2.5 2 0 4q-2.5-2 0-4z" stroke="#ffd2ad"/><path d="M3 22h20"/></svg><small>Precio</small><b>50 €</b><p><span class="nw">Menú 45 €</span> <span class="nw">+ DJ 5 €</span></p></div>
     </div>
     <a class="cta" href="#rsvp">Confirmar asistencia <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2v10M3 8l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </div>
@@ -159,7 +159,7 @@ legend.ql{float:left;width:100%}.qh,legend.ql+div{clear:both}
 .ql + input,.ql + textarea{margin-top:10px}
 input[type=text],textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1.5px solid var(--line2);border-radius:14px;padding:12px 14px;min-height:52px;transition:border-color 160ms ease,box-shadow 160ms ease}
 textarea{min-height:92px;resize:vertical}
-input[type=text]:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 4px light-dark(#4e3d3614,#f3e9e314)}
+input[type=text]:focus,textarea:focus{outline:none;border-color:var(--sel);box-shadow:0 0 0 4px #c4561f1f}
 input::placeholder,textarea::placeholder{color:var(--soft)}
 
 /* selectable option */
@@ -167,33 +167,33 @@ input::placeholder,textarea::placeholder{color:var(--soft)}
 .opt input{position:absolute;opacity:0;pointer-events:none}
 .box{position:relative;display:flex;align-items:center;gap:12px;min-height:58px;padding:12px 14px;border:1.5px solid var(--line2);border-radius:16px;background:var(--card);box-shadow:0 1px 2px #4e3d3610;transition:transform 160ms var(--ease),border-color 160ms ease,background-color 160ms ease,box-shadow 160ms ease}
 .opt:active .box{transform:scale(.97)}
-@media (hover:hover) and (pointer:fine){.opt:hover .box{border-color:var(--ink)}}
+@media (hover:hover) and (pointer:fine){.opt:hover .box{border-color:var(--sel)}}
 .dot{flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--line2);display:grid;place-items:center;transition:background-color 160ms ease,border-color 160ms ease}
 .dot svg{width:13px;height:13px;opacity:0;transform:scale(.6);transition:opacity 160ms ease,transform 200ms var(--ease)}
-.opt input:checked+.box{border-color:var(--ink);background:var(--ink);color:var(--card);box-shadow:0 8px 18px -10px #4e3d36aa}
-.opt input:checked+.box .dot{background:var(--card);border-color:var(--card)}
-.opt input:checked+.box .dot svg{opacity:1;transform:scale(1);color:var(--ink)}
+.opt input:checked+.box{border-color:var(--sel);background:var(--sel);color:#fff;box-shadow:0 8px 18px -10px #9e4317aa}
+.opt input:checked+.box .dot{background:#fff;border-color:#fff}
+.opt input:checked+.box .dot svg{opacity:1;transform:scale(1);color:var(--sel)}
 .opt input:focus-visible+.box{outline:2px solid var(--pinkD);outline-offset:3px}
 .box b{font-weight:600;font-size:16px;display:block;line-height:1.25}
 .box em{font-style:normal;font-size:13px;opacity:.75;display:block;line-height:1.35}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}
 .duo .opt{display:flex}.duo .opt .box{flex:1;width:100%}
 .box .ico{flex:none;width:40px;height:40px;margin-left:auto}
-.opt input:checked+.box .ico{--accent:#d8b48f}
+.opt input:checked+.box .ico{--accent:#ffd2ad}
 @media(max-width:480px){.duo.att{grid-template-columns:1fr}}
 
 /* costume */
 .cos .box{flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;gap:8px;padding:26px 12px 18px;min-height:256px;border-radius:120px 120px 18px 18px;background:var(--c);border-color:var(--cB)}
-.cos .s{--c:light-dark(#fff4cf,#4d4227);--cB:light-dark(#ecd88f,#6b5c34)}
-.cos .d{--c:light-dark(#ffe5d3,#4f3627);--cB:light-dark(#efbc98,#6e4a35)}
+.cos .s{--c:#fff3cc;--cB:#efd27f}
+.cos .d{--c:#ffe2cf;--cB:#f2b48d}
 .cos .box svg.art{width:64px;height:64px;flex:none;color:var(--ink);margin-top:6px}
 .cos .box b{font-family:Italiana,serif;font-weight:400;font-size:clamp(20px,5.6vw,25px);white-space:nowrap;margin-top:4px}
 .cos .box em{max-width:15em}
 .cos .box .dot{order:9;margin-top:auto;background:var(--card);width:26px;height:26px}
 .cos .box em{margin-bottom:10px}
-.cos .opt input:checked+.box{background:var(--c);color:var(--ink);border-color:var(--ink);border-width:2px;box-shadow:0 0 0 4px var(--cB),0 10px 22px -12px #4e3d36aa}
-.cos .opt input:checked+.box .dot{background:var(--ink);border-color:var(--ink)}
-.cos .opt input:checked+.box .dot svg{color:var(--card)}
+.cos .opt input:checked+.box{background:var(--c);color:var(--ink);border-color:var(--sel);border-width:2px;box-shadow:0 0 0 4px var(--cB),0 10px 22px -12px #4e3d36aa}
+.cos .opt input:checked+.box .dot{background:var(--sel);border-color:var(--sel)}
+.cos .opt input:checked+.box .dot svg{color:#fff}
 
 /* chips */
 .chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:8px}
@@ -209,7 +209,7 @@ input::placeholder,textarea::placeholder{color:var(--soft)}
 .hide{display:none!important}
 .err{color:#b8344f;font-weight:500;margin:0 0 14px;font-size:15px}
 .err:empty{display:none}
-.send{width:100%;border:0;cursor:pointer;font:600 17px Sarabun,sans-serif;background:var(--ink);color:var(--card);border-radius:999px;min-height:58px;transition:transform 160ms var(--ease),opacity 160ms ease}
+.send{width:100%;border:0;cursor:pointer;font:600 17px Sarabun,sans-serif;background:var(--sel);color:#fff;border-radius:999px;min-height:58px;transition:transform 160ms var(--ease),opacity 160ms ease}
 .send:active{transform:scale(.97)}
 .send:disabled{opacity:.6}
 .done{text-align:center}
@@ -307,6 +307,7 @@ footer{text-align:center;color:var(--onbgSoft);font-family:Italiana,serif;font-s
    SHEET_URL: URL de la Web App de Google Apps Script (ver apps-script.gs). Si está vacía, no se guarda en hoja.
    WHATSAPP: número del organizador con prefijo y sin "+" ni espacios, p. ej. "34600111222".
              Si está vacío, WhatsApp deja que el invitado elija a quién mandarlo. */
+const EMAIL_TO  = "varioslvm@gmail.com";   // cada confirmación llega a este correo (FormSubmit)
 const SHEET_URL = "";
 const WHATSAPP  = "";
 
@@ -382,9 +383,11 @@ const showDone = (d, savedToSheet) => {
   $("wa").href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(waText(d));
   if (savedToSheet) {
     $("doneT").textContent = d.asiste === "Sí" ? "¡Apuntado! Nos vemos el 6" : "¡Recibido! Te echaremos de menos";
-    $("doneP").textContent = "Tu respuesta ya está guardada. Si quieres, avisa también por WhatsApp.";
+    $("doneP").textContent = WHATSAPP ? "Tu respuesta ya está guardada. Si quieres, avisa también por WhatsApp." : "Tu respuesta ya está guardada. ¡Gracias!";
     $("waNote").textContent = "";
+    $("wa").classList.toggle("hide", !WHATSAPP);
   } else {
+    $("wa").classList.remove("hide");
     $("doneT").textContent = "¡Último paso!";
     $("doneP").textContent = "Pulsa el botón verde y envía el mensaje que se abre en WhatsApp para que te contemos.";
     $("waNote").textContent = WHATSAPP ? "" : "Mándaselo a quien organiza el cumple.";
@@ -399,14 +402,30 @@ f.addEventListener("submit", async e => {
   const d = collect(), bad = validate(d);
   if (bad) { $("err").textContent = bad[0]; if (bad[1]) $(bad[1]).focus(); return; }
   let saved = false;
+  const btn = $("sendBtn"); btn.disabled = true; btn.textContent = "Enviando…";
+  if (EMAIL_TO) {
+    try {
+      const r = await fetch("https://formsubmit.co/ajax/" + EMAIL_TO, {
+        method: "POST",
+        headers: {"Content-Type":"application/json", "Accept":"application/json"},
+        body: JSON.stringify({
+          _subject: "Cumple Gonso 40: " + d.nombre + (d.asiste === "Sí" ? " viene" : " no viene"),
+          _template: "table", _captcha: "false",
+          Nombre: d.nombre, Asistencia: d.asiste, Disfraz: d.disfraz || "-",
+          Intolerancias: d.intolerancias || "-", Mensaje: d.mensaje || "-", Fecha: d.fecha
+        })
+      });
+      const j = await r.json().catch(() => ({}));
+      saved = r.ok && String(j.success) === "true";
+    } catch(err) { saved = false; }
+  }
   if (SHEET_URL) {
-    const btn = $("sendBtn"); btn.disabled = true; btn.textContent = "Enviando…";
     try {
       await fetch(SHEET_URL, { method: "POST", mode: "no-cors", headers: {"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(d) });
       saved = true;
-    } catch(err) { saved = false; }
-    btn.disabled = false; btn.textContent = "Enviar confirmación";
+    } catch(err) {}
   }
+  btn.disabled = false; btn.textContent = "Enviar confirmación";
   showDone(d, saved);
 });
 
