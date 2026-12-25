@@ -307,7 +307,8 @@ footer{text-align:center;color:var(--onbgSoft);font-family:Italiana,serif;font-s
    SHEET_URL: URL de la Web App de Google Apps Script (ver apps-script.gs). Si está vacía, no se guarda en hoja.
    WHATSAPP: número del organizador con prefijo y sin "+" ni espacios, p. ej. "34600111222".
              Si está vacío, WhatsApp deja que el invitado elija a quién mandarlo. */
-const EMAIL_TO  = "varioslvm@gmail.com";   // cada confirmación llega a este correo (FormSubmit)
+const FORMSPREE = "https://formspree.io/f/xkjbkono";   // Formspree: avisos a garciamartinezelena1@gmail.com
+const EMAIL_TO  = "varioslvm@gmail.com";   // FormSubmit: avisos a este correo (requiere activarlo una vez)
 const SHEET_URL = "";
 const WHATSAPP  = "";
 
@@ -403,25 +404,20 @@ f.addEventListener("submit", async e => {
   if (bad) { $("err").textContent = bad[0]; if (bad[1]) $(bad[1]).focus(); return; }
   let saved = false, failMsg = "";
   const btn = $("sendBtn"); btn.disabled = true; btn.textContent = "Enviando…";
-  if (EMAIL_TO) {
-    try {
-      const r = await fetch("https://formsubmit.co/ajax/" + EMAIL_TO, {
-        method: "POST",
-        headers: {"Content-Type":"application/json", "Accept":"application/json"},
-        body: JSON.stringify({
-          _subject: "Cumple Gonso 40: " + d.nombre + (d.asiste === "Sí" ? " viene" : " no viene"),
-          _template: "table", _captcha: "false",
-          Nombre: d.nombre, Asistencia: d.asiste, Disfraz: d.disfraz || "-",
-          Intolerancias: d.intolerancias || "-", Mensaje: d.mensaje || "-", Fecha: d.fecha
-        })
-      });
-      const j = await r.json().catch(() => ({}));
-      saved = r.ok && String(j.success) === "true";
-      if (!saved) failMsg = /activat/i.test(j.message || "")
-        ? "El formulario está pendiente de activación. Revisa el correo " + EMAIL_TO + " (también en spam) y pulsa «Activate Form». Después vuelve a enviarlo."
-        : "No se ha podido enviar tu respuesta. Revisa tu conexión y pulsa «Enviar» de nuevo.";
-    } catch(err) { saved = false; failMsg = "No se ha podido enviar tu respuesta. Revisa tu conexión y pulsa «Enviar» de nuevo."; }
-  }
+  const subject = "Cumple Gonso 40: " + d.nombre + (d.asiste === "Sí" ? " viene" : " no viene");
+  const payload = { Nombre: d.nombre, Asistencia: d.asiste, Disfraz: d.disfraz || "-", Intolerancias: d.intolerancias || "-", Mensaje: d.mensaje || "-", Fecha: d.fecha };
+  const jobs = [];
+  if (FORMSPREE) jobs.push(fetch(FORMSPREE, {
+      method: "POST", headers: {"Content-Type":"application/json", "Accept":"application/json"},
+      body: JSON.stringify(Object.assign({ _subject: subject }, payload))
+    }).then(async r => { const j = await r.json().catch(() => ({})); return r.ok && j.ok !== false; }).catch(() => false));
+  if (EMAIL_TO) jobs.push(fetch("https://formsubmit.co/ajax/" + EMAIL_TO, {
+      method: "POST", headers: {"Content-Type":"application/json", "Accept":"application/json"},
+      body: JSON.stringify(Object.assign({ _subject: subject, _template: "table", _captcha: "false" }, payload))
+    }).then(async r => { const j = await r.json().catch(() => ({})); return r.ok && String(j.success) === "true"; }).catch(() => false));
+  const results = await Promise.all(jobs);
+  saved = results.some(Boolean);
+  if (!saved && jobs.length) failMsg = "No se ha podido enviar tu respuesta. Revisa tu conexión y pulsa «Enviar» de nuevo.";
   if (SHEET_URL) {
     try {
       await fetch(SHEET_URL, { method: "POST", mode: "no-cors", headers: {"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(d) });
