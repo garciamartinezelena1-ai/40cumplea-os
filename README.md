@@ -18,19 +18,22 @@ Web de invitación y confirmación de asistencia para el cumpleaños de Gonso
 
 ## A dónde llegan las respuestas
 
-### Por correo (activo)
+Cada confirmación se envía a la vez por dos servicios:
 
-Cada confirmación se envía a **varioslvm@gmail.com** mediante [FormSubmit](https://formsubmit.co) (gratis, sin cuentas).
-El correo se cambia en esta línea de `index.html`:
+1. **Formspree** (formulario "Cumple Gonso 40", endpoint `https://formspree.io/f/xkjbkono`):
+   aviso por correo a **garciamartinezelena1@gmail.com**. Activo y probado.
+   En formspree.io > Cumple Gonso 40 > Submissions se ven todas las respuestas y se pueden
+   exportar a Excel/CSV con el botón **Export**. Plan gratuito: 50 envíos al mes entre todos los formularios de la cuenta.
+2. **FormSubmit**: aviso por correo a **varioslvm@gmail.com**.
+   Necesita activarse una vez: en varioslvm@gmail.com hay un correo de FormSubmit con el botón
+   **Activate Form** (mirar también en spam). A partir de ahí llegan todos los avisos.
+
+Se configuran en estas líneas de `index.html`:
 
 ```js
-const EMAIL_TO = "varioslvm@gmail.com";
+const FORMSPREE = "https://formspree.io/f/xkjbkono";
+const EMAIL_TO  = "varioslvm@gmail.com";
 ```
-
-**Activación (una sola vez):** la primera vez que alguien envíe el formulario desde la web publicada,
-FormSubmit mandará a varioslvm@gmail.com un correo con el botón "Activate Form". Hay que pulsarlo.
-A partir de ahí llegan todas las confirmaciones. Lo ideal es hacer una prueba antes de compartir el enlace
-(y revisar la carpeta de spam la primera vez). Esa primera respuesta de prueba no se reenvía: vuelve a enviarla después de activar.
 
 ### Lista en una Hoja de Google / Excel (opcional)
 
